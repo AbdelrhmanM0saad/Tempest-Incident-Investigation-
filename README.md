@@ -15,4 +15,4 @@ A complete end-to-end DFIR and SOC investigation of the **Tempest** capstone sce
 
 ## 👤 Author
 **Abdelrhman Mosaad Khalifa**  
-[LinkedIn](www.linkedin.com/in/abdelrhman-mosaad) 
+[LinkedIn](www.linkedin.com/in/abdelrhman-mosaad)
