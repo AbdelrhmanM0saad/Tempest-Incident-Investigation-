@@ -11,7 +11,7 @@ A complete end-to-end DFIR and SOC investigation of the **Tempest** capstone sce
 | **Formal Incident Report** | English | [📄 View Report](./Security_Incident_Report_Tempest_Investigation__IR-TEMPEST-001_.pdf) |
 | **Full Walkthrough Guide** | English | [📘 Read Guide (EN)](./Guides-Tempest-Walkthrough-EN.pdf) |
 | **الدليل العملي الكامل** | العربية | [📗 قراءة الشرح (AR)](./GuidesTempest-Walkthrough-AR.pdf) |
-| **Medium Writeup** | English | [✍️ Read on Medium](https://github.com/AbdelrhmanM0saad/Tempest-Incident-Investigation)) |
+| **Medium Writeup** | English | [✍️ Read on Medium](https://medium.com/@abdelrhmanmosaad9/inside-a-windows-compromise-a-complete-soc-investigation-of-the-tempest-incident-f3c2bb773b92)) |
 
 ## 👤 Author
 **Abdelrhman Mosaad Khalifa**  
